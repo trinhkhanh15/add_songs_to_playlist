@@ -1,0 +1,10 @@
+# Danh sách bài hát cần thêm vào playlist
+# Mỗi dòng một bài hát
+# Có thể chỉ ghi tên bài hát hoặc "Tên bài hát - Tên nghệ sĩ"
+# Dòng bắt đầu bằng # sẽ bị bỏ qua
+
+Bohemian Rhapsody - Queen
+Imagine - John Lennon
+Hotel California - Eagles
+Stairway to Heaven - Led Zeppelin
+Billie Jean - Michael Jackson
